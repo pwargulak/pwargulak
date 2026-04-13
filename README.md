@@ -6,7 +6,7 @@
   <br/><br/>
 
   # Hi, I'm Piotr Wargulak
-  ### Java Domain Lean @ SolDevelo
+  ### Java Domain Lead @ SolDevelo
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/piotr-wargulak-a41b9099)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pwargulak@soldevelo.com)
